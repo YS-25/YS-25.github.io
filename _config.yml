@@ -1,19 +1,21 @@
-# Site settings
-# These are used to personalize your new site.
-title: Mary Lou Algorithm # your name here
-logo: "/images/logo.png?raw=true" # your photo (or logo) here
-description: > # your text below (remove <br /> elements if you don't need line breaks)
+# Site settings (CSU-CS Senior Portfolio Template)
+title: YS-25
+logo: /images/logo.png
+description: >
   CSCI 496: Senior Portfolio<br />
   In partial fulfillment of the requirements for the degree of
-  Bachelor of Science in Computer-Science (class of 2040)
+  Bachelor of Science in Computer Science
   <br /><br />
-  <a href="https://example.com/resume">View My Resume</a>
+  <a href="https://github.com/YS-25/senior-portfolio/blob/main/pdf/resume.pdf">View My Resume (Private)</a>
   <br /><br />
-  <a href="https://www.linkedin.com/in/example/">View My LinkedIn Profile</a>
-repository: "csci-csu/csci-portfolio"
-github_username:  username # update with your username
-google_analytics: UA-000000-0 # your Google Analytics tracking ID here
+  <a href="https://github.com/YS-25">View My GitHub Profile</a>
+  <br /><br />
+  <a href="https://github.com/YS-25/senior-portfolio/blob/main/index.md">Full Course Portfolio (Private)</a>
+repository: "YS-25/YS-25.github.io"
+github_username: YS-25
+url: "https://ys-25.github.io"
+baseurl: ""
+show_downloads: false
 
-# Build setting
+# Build setting (unchanged from the supplied template)
 theme: jekyll-theme-minimal
-

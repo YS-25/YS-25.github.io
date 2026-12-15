@@ -1,48 +1,51 @@
+---
+layout: default
+title: HTML Parser and Web Crawler
+---
+
 [Back to Portfolio](./)
 
-Project 1 Title
-===============
+HTML Parser and Web Crawler
+===========================
 
--   **Class:** 
--   **Grade:** 
--   **Language(s):** 
--   **Source Code Repository:** [features/mastering-markdown](https://guides.github.com/features/mastering-markdown/)  
-    (Please [email me](mailto:example@csustudent.net?subject=GitHub%20Access) to request access.)
+-   **Class:** CSCI 315
+-   **Grade:** [Private — see course portfolio](https://github.com/YS-25/senior-portfolio/blob/main/project1.md)
+-   **Language(s):** C++
+-   **Source Code Repository:** [csci315-html-parser](https://github.com/YS-25/csci315-html-parser)  
+    (Private repository; access is limited to authorized collaborators.)
+-   **GitHub Release:** [Version 1.0.0](https://github.com/YS-25/csci315-html-parser/releases/tag/v1.0.0) (Linux x86_64 executable, private)
 
 ## Project description
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+This project checks HTML tags and counts the other local pages that can be reached through links.
 
 ## How to compile and run the program
 
-How to compile (if applicable) and run the project.
+Run these commands from the project folder on Linux with g++ installed.
 
 ```bash
-cd ./project
-python setup.py
+g++ -std=c++23 -O2 src/*.cpp -o html-test
+./html-test pages/index.html pages/unbalanced1.html pages/unbalanced2.html pages/csu.html pages/theend.html
 ```
-
-If the programming language does not require compilation, the update the heading to be “How to run the program.” If your application is deployed on a remote service, including instructions on how to deploy it.
 
 ## UI Design
 
-Almost every program requires user interaction, even command-line programs. Include in this section the tasks the user can complete and what the program does. You don't need to include how it works here; that information may go in the project description or in an additional section, depending on its significance.
+This is a command-line program. The user runs it from a terminal. The program reads the input for the selected test and prints its results.
 
-Lorem ipsum dolor sit amet (see Fig 1), consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat (see Fig 2). Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum (see Fig 3).
+The figures show actual terminal output recorded during testing.
 
-![screenshot](images/dummy_thumbnail.jpg)  
-Fig 1. The launch screen
+![Fig. 1](images/project1-fig1.png)  
+Fig. 1. Example pages with balanced and unbalanced tags and visit counts.
 
-![screenshot](images/dummy_thumbnail.jpg)  
-Fig 2. Example output after input is processed.
+![Fig. 2](images/project1-fig2.png)  
+Fig. 2. Results for all supplied HTML test pages.
 
-![screenshot](images/dummy_thumbnail.jpg)  
-Fig 3. Feedback when an error occurs.
+## How the program works
 
-## 3. Additional Considerations
+A linked queue stores parsed tags. A linked stack matches opening and closing tags. A second queue explores linked pages, and a list of visited file names prevents repeated visits. The program prints whether each page is balanced and how many other pages can be reached. It is a local-file crawler for the course test format, not a full web browser.
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
+## Additional Considerations
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+The program works with the supplied local HTML test files, not live web pages. See the private repository for the full test cases.
 
 [Back to Portfolio](./)

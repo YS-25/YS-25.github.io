@@ -1,68 +1,82 @@
+---
+layout: default
+title: Portfolio
+---
+
 Portfolio
 =========
 
 Programming Projects
 --------------------
 
-*For access to my private project repositories, please [email me](mailto:example@csustudent.net?subject=GitHub%20Access) with the subject line, GitHub Access.
+*My source code repositories are private. The full course portfolio, grades, résumé and document files are available to authorized collaborators. The public site shows project descriptions and sample output.*
 
 ---
-### [Project 1 Title | CSCI 301](project1)
 
-![Project 1 Thumbnail Name](images/dummy_thumbnail.jpg)
+### [HTML Parser and Web Crawler | CSCI 315](project1.html)
 
----
-### [Project 2 Title | CSCI 315](project1)
-
-![Project 2 Thumbnail Name](images/dummy_thumbnail.jpg)
+[![HTML Parser and Web Crawler sample output](images/project1-fig1.png)](project1.html)
 
 ---
-### [Project 3 Title | CSCI 325](project1)
 
-![Project 3 Thumbnail Name](images/dummy_thumbnail.jpg)
+### [Minimum Overlap Problem | CSCI 315](project2.html)
+
+[![Minimum Overlap Problem sample output](images/project2-fig1.png)](project2.html)
 
 ---
-### [Project 4 Title | CSCI 332](project1)
 
-![Project 4 Thumbnail Name](images/dummy_thumbnail.jpg)
+### [Solving a Number Puzzle Using Recursion | CSCI 415](project3.html)
+
+[![Solving a Number Puzzle Using Recursion sample output](images/project3-fig1.png)](project3.html)
+
+---
+
+### [Maximum Flow Algorithm | CSCI 415](project4.html)
+
+[![Maximum Flow Algorithm sample output](images/project4-fig1.png)](project4.html)
 
 ---
 
 Ethics Papers
 -------------
 
-### [Paper 1 Title](/pdf/sample_presentation.pdf)
+### [AI Ethics in the Career of a Machine Learning Engineer](https://github.com/YS-25/senior-portfolio/blob/main/pdf/CSCI301_AI_Ethics_Machine_Learning_Engineer.pdf)
 
--   **Class:**  
--   **Grade:**
+-   **Class:** CSCI 301
+-   **Grade:** [Private — see course portfolio](https://github.com/YS-25/senior-portfolio/blob/main/index.md)
+-   **PDF:** Private (GitHub sign-in and access required)
 
-### [Paper 2 Title](/pdf/sample_presentation.pdf)
+### [Ethics in the Future Career](https://github.com/YS-25/senior-portfolio/blob/main/pdf/CSCI325_Ethics_in_the_Future_Career.pdf)
 
--   **Class:** 
--   **Grade:**
+-   **Class:** CSCI 325
+-   **Grade:** [Private — see course portfolio](https://github.com/YS-25/senior-portfolio/blob/main/index.md)
+-   **PDF:** Private (GitHub sign-in and access required)
 
-### [Paper 3 Title](/pdf/sample_presentation.pdf)
+### [Ethical Analysis of AI-assisted Scientific Discovery](https://github.com/YS-25/senior-portfolio/blob/main/pdf/CSCI415_AI_Assisted_Scientific_Discovery.pdf)
 
--   **Class:** 
--   **Grade:**
+-   **Class:** CSCI 415
+-   **Grade:** [Private — see course portfolio](https://github.com/YS-25/senior-portfolio/blob/main/index.md)
+-   **PDF:** Private (GitHub sign-in and access required)
 
 ---
 
 Presentations
 -------------
 
-### [Presentation 1 Title](/pdf/sample_presentation.pdf)
+*These project presentations were prepared for this portfolio and have not been graded as classroom presentations.*
 
-- **Class:** 
-- **Grade:**
+### [HTML Parser and Web Crawler](https://github.com/YS-25/senior-portfolio/blob/main/pdf/CSCI315_HTML_Parser_and_Web_Crawler.pdf)
 
+- **Class:** CSCI 315
+- **Grade:** Not graded (new portfolio presentation)
+- **PDF:** Private (GitHub sign-in and access required)
 
-### [Presentation 2 Title](/pdf/sample_presentation.pdf)
+### [Solving a Number Puzzle Using Recursion](https://github.com/YS-25/senior-portfolio/blob/main/pdf/CSCI415_Number_Puzzle_Using_Recursion.pdf)
 
-- **Class:** 
-- **Grade:**
+- **Class:** CSCI 415
+- **Grade:** Not graded (new portfolio presentation)
+- **PDF:** Private (GitHub sign-in and access required)
 
 ---
 
 <p style="font-size:11px">Page template forked from <a href="https://github.com/csu-cs/csci-portfolio">CSU-CS</a></p>
-<!-- Remove above link if you don't want to attributive -->
